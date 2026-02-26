@@ -1,7 +1,7 @@
 databases:
   - name: word-puzzle-db
     databaseName: word_puzzle_db
-    user: postgres
+    user: word_puzzle_user
     plan: free
 
 services:
