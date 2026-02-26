@@ -1,0 +1,82 @@
+{
+  "expo": {
+    "name": "Слова-Пазлы",
+    "slug": "word-puzzle",
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "sdkVersion"
+    },
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "wordpuzzle",
+    "primaryColor": "#7c3aed",
+    "description": "Угадайте слово из перемешанных букв! Тренируйте словарный запас и скорость мышления в увлекательной головоломке для всей семьи.",
+
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#07071a"
+    },
+
+    "assetBundlePatterns": ["**/*"],
+
+    "platforms": ["ios", "android", "web"],
+
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.wordpuzzle.app",
+      "buildNumber": "1",
+      "requireFullScreen": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Приложение не использует камеру.",
+        "NSMicrophoneUsageDescription": "Приложение не использует микрофон.",
+        "UIRequiresFullScreen": true
+      }
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#07071a"
+      },
+      "package": "com.wordpuzzle.app",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.VIBRATE",
+        "android.permission.INTERNET"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.CAMERA",
+        "android.permission.READ_CONTACTS",
+        "android.permission.WRITE_CONTACTS"
+      ]
+    },
+
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "backgroundColor": "#07071a",
+      "themeColor": "#7c3aed",
+      "lang": "ru",
+      "meta": {
+        "description": "Угадайте слово из перемешанных букв — онлайн игра-головоломка"
+      }
+    },
+
+    "updates": {
+      "enabled": true,
+      "fallbackToCacheTimeout": 3000,
+      "checkAutomatically": "ON_LOAD"
+    },
+
+    "plugins": [],
+
+    "extra": {
+      "eas": {
+        "projectId": "word-puzzle-project-id"
+      }
+    }
+  }
+}
