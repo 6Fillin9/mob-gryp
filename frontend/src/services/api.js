@@ -10,8 +10,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
  *
  * Документация: https://docs.expo.dev/guides/environment-variables/
  */
-const BASE_URL =
-  process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:8000/api';
+const BASE_URL = 'https://word-puzzle-api.onrender.com/api';
 
 // BUG #9 / #10 fix: callback registered by AuthContext so the interceptor
 // can trigger a real logout (setUser(null)) without a circular import.
